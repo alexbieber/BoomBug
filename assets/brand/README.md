@@ -6,6 +6,7 @@
 | `boombug-lockup.svg` | README / docs header |
 | `boombug-mark.jpg` | Raster mark (social, chat) |
 | `boombug-lockup.jpg` | Raster lockup |
+| `boombug-banner.svg` / `.jpg` | README / social hero |
 
 ## Palette
 

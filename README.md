@@ -1,13 +1,9 @@
 <p align="center">
-  <img src="assets/brand/boombug-lockup.svg" alt="boombug" width="560"/>
+  <img src="assets/brand/boombug-banner.svg" alt="BoomBug" width="920"/>
 </p>
 
 <p align="center">
-  <img src="assets/banner-v2.svg" alt="boombug banner" width="920"/>
-</p>
-
-<p align="center">
-  <strong>hunt · prove · ship</strong>
+  <img src="assets/brand/boombug-mark.svg" alt="boombug mark" width="72"/>
 </p>
 
 <p align="center">
@@ -22,9 +18,6 @@
   <img src="https://img.shields.io/badge/CLI-boom-ff2d4f?style=for-the-badge&labelColor=08080d" alt="cli"/>
 </p>
 
-<p align="center">
-  <img src="assets/brand/boombug-mark.svg" alt="boombug mark" width="88"/>
-</p>
 
 ---
 

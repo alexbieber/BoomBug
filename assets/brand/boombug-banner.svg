@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 640" role="img" aria-label="BoomBug banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08080d"/>
+      <stop offset="55%" stop-color="#0e1018"/>
+      <stop offset="100%" stop-color="#12141f"/>
+    </linearGradient>
+    <radialGradient id="hot" cx="18%" cy="35%" r="42%">
+      <stop offset="0%" stop-color="#ff2d4f" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#ff2d4f" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ff2d4f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="88%" cy="20%" r="38%">
+      <stop offset="0%" stop-color="#4cc9f0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4cc9f0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2d3a"/>
+      <stop offset="100%" stop-color="#0c0d14"/>
+    </linearGradient>
+    <radialGradient id="core" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#ff5a73"/>
+      <stop offset="100%" stop-color="#ff2d4f"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1c1e2a" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="640" fill="url(#bg)"/>
+  <rect width="1920" height="640" fill="url(#grid)"/>
+  <rect width="1920" height="640" fill="url(#hot)"/>
+  <rect width="1920" height="640" fill="url(#cool)"/>
+
+  <!-- top meta -->
+  <text x="80" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="18" letter-spacing="3.5" fill="#5f6070">BOOMBUG / HUNT · PROVE · SHIP</text>
+  <text x="1840" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="18" letter-spacing="2" fill="#9a9aa8">github.com/alexbieber/BoomBug</text>
+  <line x1="80" y1="78" x2="1840" y2="78" stroke="#1d1f2b" stroke-width="2"/>
+
+  <!-- mark -->
+  <g transform="translate(120,150) scale(0.72)">
+    <circle cx="256" cy="256" r="168" fill="none" stroke="#2a2d3a" stroke-width="6"/>
+    <circle cx="256" cy="256" r="148" fill="none" stroke="#1a1c28" stroke-width="3" stroke-dasharray="6 12"/>
+    <g stroke="#3a3e52" stroke-width="6" stroke-linecap="round">
+      <line x1="256" y1="70" x2="256" y2="98"/>
+      <line x1="256" y1="414" x2="256" y2="442"/>
+      <line x1="70" y1="256" x2="98" y2="256"/>
+      <line x1="414" y1="256" x2="442" y2="256"/>
+    </g>
+    <g stroke="#ff2d4f" stroke-width="4" stroke-linecap="round" opacity="0.85">
+      <line x1="168" y1="150" x2="152" y2="134"/>
+      <line x1="344" y1="150" x2="360" y2="134"/>
+    </g>
+    <ellipse cx="256" cy="292" rx="58" ry="72" fill="url(#shell)" stroke="#3d4258" stroke-width="4"/>
+    <ellipse cx="256" cy="214" rx="46" ry="40" fill="url(#shell)" stroke="#3d4258" stroke-width="4"/>
+    <ellipse cx="256" cy="158" rx="28" ry="24" fill="#1a1c28" stroke="#4a5068" stroke-width="4"/>
+    <ellipse cx="256" cy="292" rx="22" ry="28" fill="url(#core)"/>
+    <path d="M256 222 V360" stroke="#0a0b12" stroke-width="5"/>
+    <g fill="none" stroke="#8b91a8" stroke-width="6" stroke-linecap="round">
+      <path d="M210 230 C180 236 168 250 150 268"/>
+      <path d="M210 270 C176 280 162 300 148 322"/>
+      <path d="M302 230 C332 236 344 250 362 268"/>
+      <path d="M302 270 C336 280 350 300 364 322"/>
+    </g>
+    <path d="M242 142 C228 118 214 104 198 92" fill="none" stroke="#8b91a8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M270 142 C284 118 298 104 314 92" fill="none" stroke="#8b91a8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="198" cy="92" r="8" fill="#ff2d4f"/>
+    <circle cx="314" cy="92" r="8" fill="#4cc9f0"/>
+    <circle cx="246" cy="156" r="5" fill="#4cc9f0"/>
+    <circle cx="266" cy="156" r="5" fill="#ff2d4f"/>
+  </g>
+
+  <!-- wordmark + copy -->
+  <text x="560" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="128" font-weight="800" letter-spacing="-4">
+    <tspan fill="#f7f7fb">boom</tspan><tspan fill="#ff2d4f">bug</tspan>
+  </text>
+  <text x="568" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="28" letter-spacing="6" fill="#6b6f82">HUNT · PROVE · SHIP</text>
+  <text x="568" y="420" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="30" fill="#9a9aa8">External bug hunting for Claude Code &amp; agent harnesses</text>
+
+  <!-- bottom chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">
+    <rect x="568" y="470" width="150" height="44" rx="10" fill="#151722" stroke="#2a2d3a"/>
+    <text x="643" y="498" text-anchor="middle" fill="#ff2d4f">91 skills</text>
+    <rect x="734" y="470" width="150" height="44" rx="10" fill="#151722" stroke="#2a2d3a"/>
+    <text x="809" y="498" text-anchor="middle" fill="#4cc9f0">boom CLI</text>
+    <rect x="900" y="470" width="170" height="44" rx="10" fill="#151722" stroke="#2a2d3a"/>
+    <text x="985" y="498" text-anchor="middle" fill="#f6b44b">pro gates</text>
+  </g>
+</svg>
