@@ -1,0 +1,25 @@
+ADDITIONAL NOTES
+
+This repository is dual-licensed: code under the MIT License (see LICENSE),
+and documentation/skill content under CC BY 4.0 (see LICENSE-CONTENT).
+
+BoomBug (boombug) is maintained by Ambar Singh.
+CLI: `boom`. Config: ~/.config/boombug/
+
+It is a hardened fork/evolution of the Claude-BugHunter skill bundle originally
+published by Sachin Sharma / ElementalSoul (https://github.com/elementalsouls/Claude-BugHunter),
+later iterated as ambar-bughunter before the boombug rename.
+
+It contains:
+1. Original and modified work by Ambar Singh, licensed under MIT / CC BY 4.0
+   as applicable.
+2. Methodology and skill content derived from Claude-BugHunter and from
+   upstream community skills, which retain their original licenses (typically
+   MIT). See docs/credits.md for attribution.
+3. Pro-tier additions: coverage ledger, dead-end governor, impact prover,
+   adversarial verifier, program memory, ranker, evaluation scorecard,
+   and pro-hunter workflow (`boom go`, `/pro`).
+
+The repository does NOT redistribute unrelated upstream community skills
+directly — users install optional community extras from their original sources
+via the bootstrap script when used.

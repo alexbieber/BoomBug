@@ -1,0 +1,36 @@
+{
+  "name": "alexbieber",
+  "owner": {
+    "name": "alexbieber",
+    "url": "https://github.com/alexbieber"
+  },
+  "metadata": {
+    "description": "boombug \u2014 professional external hunting skill bundle by Ambar Singh.",
+    "version": "3.3.0"
+  },
+  "plugins": [
+    {
+      "name": "boombug",
+      "source": "./",
+      "description": "90-skill bug-hunting & external red-team bundle \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains (M365/Entra, Okta, SharePoint, vCenter, SSL-VPN, APK/iOS), recon/OSINT, reporting & validation gates, Burp MCP integration. Skills auto-load by topic; 20 slash commands.",
+      "version": "3.3.0",
+      "author": {
+        "name": "alexbieber",
+        "url": "https://github.com/alexbieber"
+      },
+      "homepage": "https://github.com/alexbieber/BoomBug",
+      "category": "security",
+      "tags": [
+        "security",
+        "offensive-security",
+        "bug-bounty",
+        "red-team",
+        "pentest",
+        "recon",
+        "osint",
+        "hunt"
+      ]
+    }
+  ],
+  "version": "3.3.0"
+}

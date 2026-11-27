@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boombug"
+version = "3.3.0"
+description = "boom — terminal-native recon/classify/triage/report runner for the BoomBug skill bundle"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ambar Singh" }]
+keywords = ["security", "bug-bounty", "recon", "claude", "pentest"]
+dependencies = []
+
+[project.optional-dependencies]
+# `requests` is optional — boom falls back to urllib when it's absent.
+http = ["requests"]
+
+[project.urls]
+Homepage = "https://github.com/alexbieber/BoomBug"
+Documentation = "https://github.com/alexbieber/BoomBug/blob/main/docs/boom-cli.md"
+
+[project.scripts]
+boom = "boom.cli:main"
+
+[tool.setuptools]
+packages = ["boom"]
+
+[tool.setuptools.package-data]
+boom = ["data/*.json"]

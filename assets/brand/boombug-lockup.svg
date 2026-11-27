@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" role="img" aria-label="boombug">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2d3a"/>
+      <stop offset="100%" stop-color="#0c0d14"/>
+    </linearGradient>
+    <radialGradient id="core" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#ff5a73"/>
+      <stop offset="100%" stop-color="#ff2d4f"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="920" height="280" rx="28" fill="#08080d"/>
+
+  <!-- mark -->
+  <g transform="translate(36,36) scale(0.406)">
+    <circle cx="256" cy="256" r="168" fill="none" stroke="#2a2d3a" stroke-width="8"/>
+    <g stroke="#3a3e52" stroke-width="8" stroke-linecap="round">
+      <line x1="256" y1="70" x2="256" y2="98"/>
+      <line x1="256" y1="414" x2="256" y2="442"/>
+      <line x1="70" y1="256" x2="98" y2="256"/>
+      <line x1="414" y1="256" x2="442" y2="256"/>
+    </g>
+    <ellipse cx="256" cy="292" rx="58" ry="72" fill="url(#shell)" stroke="#3d4258" stroke-width="4"/>
+    <ellipse cx="256" cy="214" rx="46" ry="40" fill="url(#shell)" stroke="#3d4258" stroke-width="4"/>
+    <ellipse cx="256" cy="158" rx="28" ry="24" fill="#1a1c28" stroke="#4a5068" stroke-width="4"/>
+    <ellipse cx="256" cy="292" rx="22" ry="28" fill="url(#core)"/>
+    <path d="M256 222 V360" stroke="#0a0b12" stroke-width="6"/>
+    <g fill="none" stroke="#8b91a8" stroke-width="8" stroke-linecap="round">
+      <path d="M210 230 C180 236 168 250 150 268"/>
+      <path d="M210 270 C176 280 162 300 148 322"/>
+      <path d="M302 230 C332 236 344 250 362 268"/>
+      <path d="M302 270 C336 280 350 300 364 322"/>
+    </g>
+    <path d="M242 142 C228 118 214 104 198 92" fill="none" stroke="#8b91a8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M270 142 C284 118 298 104 314 92" fill="none" stroke="#8b91a8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="198" cy="92" r="10" fill="#ff2d4f"/>
+    <circle cx="314" cy="92" r="10" fill="#4cc9f0"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="286" y="168" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="92" font-weight="800" letter-spacing="-3">
+    <tspan fill="#f7f7fb">boom</tspan><tspan fill="#ff2d4f">bug</tspan>
+  </text>
+  <text x="292" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="18" letter-spacing="4" fill="#6b6f82">HUNT · PROVE · SHIP</text>
+</svg>
