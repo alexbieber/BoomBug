@@ -2,6 +2,7 @@
 name: impact-prover
 description: "Differential impact proof gate. Use when validating IDOR, auth bypass, ATO, business logic, or any access-control finding — require two-account or unauth-vs-auth proof, a failing control, and a saved response diff before reporting."
 version: 3.0.0
+sources: original, operator_experience
 ---
 
 # impact-prover

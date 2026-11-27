@@ -2,6 +2,7 @@
 name: adversarial-verifier
 description: "Second-pass kill gate for findings. Use before any report draft when a finding looks confirmed — assume it is wrong, try to destroy it, and only proceed if it survives. Triggers on verify, second pass, adversarial review, kill the finding, false positive check."
 version: 3.0.0
+sources: original, operator_experience
 ---
 
 # adversarial-verifier

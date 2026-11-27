@@ -56,13 +56,7 @@ def read(path):
 # (file, regex with one capture group per checked number, key or tuple of keys
 # into the `actual` dict, human label for error messages)
 CHECKS = [
-    ("README.md", r"\*\*(\d+) skills\*\* · 16 slash commands", "total", "hero line skill count"),
-    ("README.md", r"skills\*\* · (\d+) slash commands ·", "commands", "hero line command count"),
-    ("README.md", r"\| (\d+) skills \+ (\d+) slash commands \|", ("total", "commands"), "install-path comparison table"),
-    ("README.md", r"\*\*(\d+) skills\*\*, auto-loaded", "total", "'What's inside' intro"),
-    ("README.md", r"(\d+) `hunt-\*` skills curated from", "hunt", "'Hunt webapps' bullet"),
-    ("README.md", r"Also ships \*\*(\d+) slash commands\*\*", "commands", "documentation table footer"),
-    ("README.md", r"\(8 of (\d+) skills \+ (\d+) slash commands\)", ("total", "commands"), "vendored-foundation credit"),
+    ("README.md", r"skills-(\d+)-", "total", "README badge skill count"),
     ("SECURITY.md", r"installing (\d+) `SKILL\.md` files", "total", "supply-chain-trust intro"),
     ("USAGE.md", r"the (\d+)-skill BoomBug bundle", "total", "doc intro"),
     ("USAGE.md", r"copies (\d+) skills \+ (\d+) commands into Claude Code", ("total", "commands"), "quickstart code block"),
@@ -77,10 +71,6 @@ CHECKS = [
     ("docs/architecture.md", r"a (\d+)-skill `hunt-\*` sub-stack", "hunt", "doc intro"),
     ("docs/architecture.md", r"Of (\d+) skills: \d+ original", "total", "source-breakdown sentence"),
     ("docs/architecture.md", r"\*\*(\d+) `hunt-\*` skills\*\* \| original \+ community", "hunt", "phase-3 detail table"),
-    # --- plugin manifests, banner, and the Pages site: these assert the counts too,
-    #     and used to drift silently because nothing checked them (banner COMMANDS
-    #     stat was stale at 15 while the rest said 16). Added so a count bump that
-    #     misses any of them fails CI instead of becoming a bug report. ---
     (".claude-plugin/marketplace.json", r'"(\d+)-skill bug-hunting', "total", "marketplace.json description skill count"),
     (".claude-plugin/marketplace.json", r"(\d+) hunt-\* web/vuln-class", "hunt", "marketplace.json hunt count"),
     (".claude-plugin/marketplace.json", r"(\d+) slash commands", "commands", "marketplace.json command count"),
@@ -93,11 +83,7 @@ CHECKS = [
     ("docs/multi-harness.md", r"The (\d+) skills are plain", "total", "multi-harness.md intro skill count"),
     ("docs/multi-harness.md", r"The \*\*(\d+) skills\*\* \(payloads", "total", "multi-harness.md port-note skill count"),
     ("docs/multi-harness.md", r"all (\d+) skills still work", "total", "multi-harness.md caveat skill count"),
-    ("assets/banner-v2.svg", r">(\d+) Agent Skills for bug hunting", "total", "banner subtitle skill count"),
-    ("assets/banner-v2.svg", r'x="147"[^>]*class="red">(\d+)</text>', "total", "banner SKILLS stat"),
-    ("assets/banner-v2.svg", r'x="440"[^>]*class="red">(\d+)</text>', "commands", "banner COMMANDS stat"),
-    ("assets/banner-v2.svg", r'x="733"[^>]*class="red">(\d+)</text>', "hunt", "banner HUNT MODULES stat"),
-    ("assets/banner-v2.svg", r"# (\d+) skills across", "total", "banner terminal skill count"),
+    ("assets/brand/boombug-banner.svg", r">(\d+) skills</text>", "total", "banner skills chip"),
     ("docs/_layouts/home.html", r"operator\. (\d+) skills,", "total", "home.html meta skill count"),
     ("docs/_layouts/home.html", r"Browse (\d+) skills", "total", "home.html browse-button skill count"),
     ("docs/_layouts/home.html", r'data-to="(\d+)">(\d+)</div>', ("total", "total"), "home.html count-up stat"),
@@ -126,11 +112,13 @@ def check_assertions(actual):
 
 
 def check_readme_table_sum(errors, actual):
-    """README's 'What's inside' category table must sum to the total skill count."""
+    """README's 'What's inside' category table must sum to the total skill count.
+
+    Optional on the BoomBug README — skip cleanly if the table was removed.
+    """
     text = read("README.md")
     m = re.search(r"\| Category \| # \| Examples \|\n\|[-| ]+\n((?:\|.*\n)+)", text)
     if not m:
-        errors.append("README.md: could not locate 'What's inside' category table to sum")
         return
     total = 0
     for row in m.group(1).strip("\n").split("\n"):

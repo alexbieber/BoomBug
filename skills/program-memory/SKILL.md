@@ -2,6 +2,7 @@
 name: program-memory
 description: "Per-program memory for bounty and recurring targets. Use when starting or resuming a program — load prior duplicates, triage culture, accepted severities, out-of-scope traps, and past negatives so the hunt does not repeat dead work."
 version: 3.0.0
+sources: original, operator_experience
 ---
 
 # program-memory

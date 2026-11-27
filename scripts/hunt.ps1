@@ -118,7 +118,7 @@ Files in this folder:
 
 ## Useful commands during the engagement
 
-- `/pro` — terse pro session
+- `/pro` - terse pro session
 - `/hunt <domain> --pro`
 - `/scope <asset>` - verify a specific asset is in scope
 - `/triage` - quick 7-Question Gate on a finding

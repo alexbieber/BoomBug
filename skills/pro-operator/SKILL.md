@@ -2,6 +2,7 @@
 name: pro-operator
 description: "Terse session mode for experienced bug hunters and pentesters. Use when the operator says /pro, --pro, pro mode, skip the ceremony, or works like a senior researcher — minimize prompts, maximize signal, keep prove/verify gates."
 version: 3.1.0
+sources: original, operator_experience
 ---
 
 # pro-operator

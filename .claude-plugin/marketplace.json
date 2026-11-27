@@ -12,7 +12,7 @@
     {
       "name": "boombug",
       "source": "./",
-      "description": "90-skill bug-hunting & external red-team bundle \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains (M365/Entra, Okta, SharePoint, vCenter, SSL-VPN, APK/iOS), recon/OSINT, reporting & validation gates, Burp MCP integration. Skills auto-load by topic; 20 slash commands.",
+      "description": "91-skill bug-hunting & external red-team bundle \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains, recon/OSINT, reporting & validation gates, Burp MCP. 21 slash commands.",
       "version": "3.3.0",
       "author": {
         "name": "alexbieber",

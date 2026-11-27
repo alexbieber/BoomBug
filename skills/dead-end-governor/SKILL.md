@@ -2,6 +2,7 @@
 name: dead-end-governor
 description: "Force rotation when hunting stalls. Use whenever payloads get identical responses, WAF echoes, or 20+ minutes pass on one endpoint — record fingerprints, stop the payload family, and switch class/host/account."
 version: 3.0.0
+sources: original, operator_experience
 ---
 
 # dead-end-governor

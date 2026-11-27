@@ -1,6 +1,6 @@
 {
   "name": "boombug",
-  "description": "90+ skill bug-hunting bundle with pro mode (/pro, boom go) \u2014 coverage/prove/verify gates, enterprise perimeter skills, Burp MCP. 20+ slash commands; skills auto-load by topic.",
+  "description": "91-skill bug-hunting & external red-team bundle for Claude Code \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains, recon/OSINT, reporting & validation gates, Burp MCP. Skills auto-load by topic; 21 slash commands included.",
   "version": "3.3.0",
   "author": {
     "name": "alexbieber",

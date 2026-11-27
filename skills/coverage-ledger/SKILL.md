@@ -2,6 +2,7 @@
 name: coverage-ledger
 description: "Engagement coverage accounting. Use at recon handoff, mid-hunt, and before reporting — track every P1 endpoint as untested/tested/skipped/blocked/validated/confirmed so the hunt cannot declare done while Priority-1 surface remains untouched."
 version: 3.0.0
+sources: original, operator_experience
 ---
 
 # coverage-ledger
